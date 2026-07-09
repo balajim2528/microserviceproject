@@ -99,4 +99,4 @@ With the rise in digital payments, fraud detection is more critical than ever. T
 
 1. Clone the repo:
    ```bash
-   git clone https://github.com/Rameshraj55/PayShield-Real-Time-Fraud-Detection-Engine.git
+   git clone https://github.com/balajim2528/PayShield-Real-Time-Fraud-Detection-Engine.git
